@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '__SCRIPT_HASH__'; style-src '__STYLE_HASH__'; font-src data:; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14130F">
+<title>__TITLE__</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<main id="stage" aria-live="polite">
+  <div id="bg"></div>
+  <canvas class="layer" id="dots" aria-hidden="true"></canvas>
+  <canvas class="layer" id="scene" aria-hidden="true"></canvas>
+</main>
+<div id="bars" aria-hidden="true"></div>
+<nav id="controls" hidden>
+  <button id="prev">הקודם</button>
+  <button id="pause" aria-pressed="false">השהיה</button>
+  <button id="next">הבא</button>
+  <button id="sound" aria-pressed="false">מוזיקה</button>
+  <button id="how">איך ספרנו</button>
+</nav>
+<dialog id="method"></dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>
